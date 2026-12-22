@@ -1,118 +1,107 @@
-<!-- ===================== HEADER ===================== -->
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=700&height=70&duration=3000&lines=Hi+I'm+Amir+👋;Full-Stack+Developer+💻;.NET+%7C+Angular+%7C+MongoDB;Building+Something+Cool+🚀" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=220&section=header&text=AmirProm&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58&descSize=19" />
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/8bc3c271-8e82-41ec-be52-d9f692fa5677" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=38BDF8&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Amir;Full-Stack+Developer;ASP.NET+Core+%7C+Angular;Always+learning.+Always+building." />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AmirProm&label=Profile%20Views&color=0e75b6&style=flat" />
-  <img src="https://img.shields.io/github/followers/AmirProm?label=Followers&style=flat" />
-</p>
+</div>
 
----
+## 👨‍💻 About Me
 
-<h2 align="center">🖋️ About Me</h2>
+I'm Amir, a Full-Stack Developer working with **ASP.NET Core**
+and **Angular**.
 
-<p align="center">
-  <img src="https://github-widgetbox.vercel.app/api/profile?username=AmirProm&data=followers,repositories,stars,commits&theme=nautilus" />
-</p>
+I enjoy designing backend systems, building interactive
+interfaces and understanding how software works under the hood.
 
-<p align="center">
-  I'm Amir, a Full-Stack Developer focused on building clean,
-  scalable and secure web applications.
-</p>
-
-<p align="center">
-  🔹 Backend enthusiast<br>
-  🔹 .NET & ASP.NET Core<br>
-  🔹 Angular & TypeScript<br>
-  🔹 MongoDB<br>
-  🔹 Interested in Web Security & System Architecture
-</p>
+- 🔭 Currently building **Real Estate Management**
+- 🌱 Exploring Clean Architecture and Domain-Driven Design
+- 🛡️ Interested in application security
+- 🐧 Developing on Linux
+- 🧠 Learning through real-world projects
 
 ---
 
-<h2 align="center">⚡ What I'm Working With</h2>
+## ⚡ Technology Stack
 
-<p align="center">
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=dotnet,cs,angular,ts,js,mongodb,git,github,linux,vscode" />
+### Backend
 
-</p>
+<img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" />
 
----
+C# • ASP.NET Core • REST APIs • SignalR • JWT
 
-<h2 align="center">🛠️ Tech Stack</h2>
+### Frontend
 
-<h3 align="center">💻 Backend</h3>
+<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass&theme=dark" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,cs" />
-</p>
+Angular • TypeScript • JavaScript • HTML • CSS • SCSS
 
-<p align="center">
-  ASP.NET Core • Web API • JWT • REST API • Authentication
-</p>
+### Databases
 
-<h3 align="center">🎨 Frontend</h3>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres&theme=dark" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css" />
-</p>
+MongoDB • PostgreSQL (Learning)
 
-<p align="center">
-  Angular • TypeScript • JavaScript • HTML • CSS
-</p>
+### Development Tools
 
-<h3 align="center">🗄️ Database & Tools</h3>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,git,github,linux,vscode" />
-</p>
+Git • GitHub • Gitea • Linux • VS Code
+
+</div>
 
 ---
 
+## 🚀 Featured Projects
 
+### 🏠 Real Estate Management
 
+A real estate office management platform currently
+in early development.
+
+`C#` `ASP.NET Core` `Clean Architecture`
+
+[Explore Repository →](https://github.com/AmirProm/RealEstateManagement)
+
+### 💬 Synq
+
+A social networking application featuring user profiles,
+member discovery and real-time communication.
+
+`Angular` `ASP.NET Core` `MongoDB` `SignalR`
+
+[Explore Repository →](https://github.com/AmirProm/Synq)
 
 ---
 
-<h2 align="center">📈 Contribution Graph</h2>
+## 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AmirProm&theme=tokyo-night&hide_border=true" />
-</p>
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AmirProm&bg_color=0d1117&color=38bdf8&line=818cf8&point=ffffff&area=true&hide_border=true" />
+
+</div>
 
 ---
 
-<h2 align="center">📫 Connect With Me</h2>
+<div align="center">
 
-<p align="center">
+### 🌐 Find Me Online
 
 <a href="https://github.com/AmirProm">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<br><br>
 
-</p>
+<img src="https://komarev.com/ghpvc/?username=AmirProm&label=Profile%20Views&color=0891b2&style=flat-square" />
 
----
+<br><br>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
-</p>
+**Learning by building. Improving with every commit.**
 
-<h3 align="center">
-  💙 Thanks for visiting my profile!
-</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=120&section=footer" />
 
-<p align="center">
-  <i>Code. Build. Learn. Repeat. 🚀</i>
-</p>
+</div>
